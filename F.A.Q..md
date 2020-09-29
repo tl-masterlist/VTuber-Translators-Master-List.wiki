@@ -13,3 +13,7 @@ Here is the workflow:
 4. Once TL quality has been determined (great/decent/bad/etc.) and a submission receives enough votes, the submission will be marked as "To be added".
 5. The final submission will be added to the master list in the appropriate category as determined by TL quality.
 
+### I disagree with this list. I think translator X (don't) deserve to be in the list!
+This is why we need your contributions! You can help discuss in the issue page of the translator. Voice your opinions and vote! As mentioned, the list and quality of each translator are always changing and we need people to keep the list accountable and up to date.
+
+Do note that translation quality will still be determined by certified people. If you want to be a part of translation checker, [apply here](https://github.com/tl-masterlist/VTuber-Translators-Master-List/issues/8)!
