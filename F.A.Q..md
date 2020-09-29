@@ -1,0 +1,1 @@
+This page will serve as a FAQ list
