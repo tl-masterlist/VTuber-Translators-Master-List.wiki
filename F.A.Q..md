@@ -1,7 +1,7 @@
 TODO: rewrite stuff where appropriate, add more details, idk.
 
 ### Why aren't 'bad' translators listed too?
-The purpose of this list wasn't to point out bad translators. It is to highlight good ones. If a translator doesn't make it to the list, we want them to push themselves to improve their production quality. 
+The purpose of this list wasn't to point out bad translators. It is to highlight good ones. If a translator doesn't make it to the list, we want them to push themselves to improve their production quality. The same applies to translators already on the list, we want them to maintain their production quality. **The list is constantly reviewed and subject to change** as new and old translators are added or crossed off the list.
 
 TODO: Reword this section better
 
