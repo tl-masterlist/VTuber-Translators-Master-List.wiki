@@ -1,5 +1,8 @@
 TODO: rewrite stuff where appropriate, add more details, idk.
 
+### How did this list came to be?
+It all started with a list compiled by Yosh, who has been curating the list on a Google Docs file. The file was meant to let other people write comments and their opinions on each item on the list. After some time, the list became so long and popular enough that it received a lot of traffic until it was no longer manageable in its format (Google Docs literally bugged out due to hundreds of comments and viewers at the same time). To better organize the list and serve a better platform for discussion and contribution, it was decided to migrate the list to its current format on this repository.
+
 ### Why aren't 'bad' translators listed too?
 The purpose of this list wasn't to point out bad translators. It is to highlight good ones. If a translator doesn't make it to the list, we want them to push themselves to improve their production quality. The same applies to translators already on the list, we want them to maintain their production quality. **The list is constantly reviewed and subject to change** as new and old translators are added or crossed off the list.
 
