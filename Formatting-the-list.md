@@ -26,14 +26,13 @@ YouTube embed doesn't work on GitHub, so alternatively you can put an image of t
 <details>
 <summary>This format is plain simple. It's what's already in use right now.</summary>
 
-You can try to generate this format on this page: [https://regexr.com/5dge3](https://regexr.com/5dge3)  
-Just copy and paste the "Link to content examples" section
-
 > <a href="http://www.youtube.com/watch?feature=player_embedded&v=_L2DsyL06rI" target="_blank"><img src="http://img.youtube.com/vi/_L2DsyL06rI/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br><b>5 Minutes of Sleepy Matsuri</b></a>  
 >
 > <a href="http://www.youtube.com/watch?feature=player_embedded&v=HgRdK_pVUTY" target="_blank"><img src="http://img.youtube.com/vi/HgRdK_pVUTY/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br><b>Natsuiro Matsuri – 500k Subs Celebration (FULLY TRANSLATED)</b></a>  
 >
 > <a href="http://www.youtube.com/watch?feature=player_embedded&v=H36RgkED4ow" target="_blank"><img src="http://img.youtube.com/vi/H36RgkED4ow/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br><b>Natsuiro Matsuri – Heart Attack Warning</b></a>  
+
+See [Using regex to generate thumbnails](#using-regex-to-generate-thumbnails) for code.
 
 </details>
 <details>
@@ -89,6 +88,18 @@ Just copy and paste the "Link to content examples" section
 |:---|:---
 &#x3C;a href=&#x22;http://www.youtube.com/watch?feature=player_embedded&#x26;v=H36RgkED4ow&#x22; target=&#x22;_blank&#x22;&#x3E;&#x3C;img src=&#x22;http://img.youtube.com/vi/H36RgkED4ow/0.jpg&#x22; alt=&#x22;Thumbnail&#x22; width=&#x22;240&#x22; height=&#x22;180&#x22; border=&#x22;10&#x22; /&#x3E;&#x3C;br&#x3E;&#x3C;b&#x3E;Natsuiro Matsuri &#x2013; Heart Attack Warning&#x3C;/b&#x3E;&#x3C;/a&#x3E; | </code></pre>
 </details>
+
+## Using regex to generate thumbnails
+You can try to generate the plain format on this page: [https://regexr.com/5dge3](https://regexr.com/5dge3)  
+Just copy and paste the "Link to content examples" section.  
+
+**Lookup expression:**  
+`\[(.*)\]\(.+\/(?:[\w\-]+\?v=|embed\/|v\/)?([\w\-]{11}).*\)`  
+**List:**  
+`<a href="http://www.youtube.com/watch?feature=player_embedded&v=$2" target="_blank"><img src="http://img.youtube.com/vi/$2/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br><b>$1</b></a>  \n\n`  
+
+`$1` refers to original URL text (video title). `$2` refers to YouTube video ID
+
 
 # Table of Contents
 We don't really need to edit this, but just in case use [this generator here](https://ecotrust-canada.github.io/markdown-toc/). It converts headers into points on a TOC.
