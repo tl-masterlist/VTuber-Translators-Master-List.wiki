@@ -1,6 +1,9 @@
 # Markdown
 This is what we use. If you don't know how Markdown works, I suggest you learn it! [Here's a handy cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
+# List order
+Latin alphabetical in ascending order is preferred (A-Z). Due to the audience of this list, we opt to romanize kana before sorting if no English translation is available but retain channel names as is.  
+Example: Alice, <abbr title="Baba">ババ</abbr>, <abbr title="Coco">ココ</abbr>, Dave, Eve, Frank, Gomenasorry Subs, <abbr title="Haachama">はあちゃま</abbr> Simp, Ivan, Judy, <abbr title="Kusa">草 Subs</abbr>,  and so on.
 
 # Items on list
 <details>
@@ -8,13 +11,12 @@ This is what we use. If you don't know how Markdown works, I suggest you learn i
   So the list doesn't get too long
 </details>
 
-**Code:**
+**Code:**  
 <pre><code>&#x3C;details&#x3E;
   &#x3C;summary&#x3E;Spoiler styled&#x3C;/summary&#x3E;
   So the list doesn&#x27;t get too long
 &#x3C;/details&#x3E;</code></pre>
-**Learn more:**
-
+**Learn more:**  
 [Using &#x3C;details&#x3E; in GitHub](https://gist.github.com/ericclemmons/b146fe5da72ca1f706b2ef72a20ac39d)  
 [&#x3C;details&#x3E;: The Details disclosure element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details)
 
@@ -34,9 +36,12 @@ YouTube embed doesn't work on GitHub, so alternatively you can put an image of t
 
 See [Using regex to generate thumbnails](#using-regex-to-generate-thumbnails) for code.
 
-</details>
+</details>  
+
+**The rest of these formats use [Tables](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables):**  
+
 <details>
-<summary>This format scales horizontally. It doesn't make the list long, but it doesn't look so good with more than 3 thumbnails. Also thumbnail gets squished if title is short</summary>
+<summary>This format scales horizontally. It doesn't make the list long, but it doesn't look so good with more than 3 thumbnails. Also thumbnail gets squished if title is short.</summary>
 
 > <a href="http://www.youtube.com/watch?feature=player_embedded&v=_L2DsyL06rI" target="_blank"><img src="http://img.youtube.com/vi/_L2DsyL06rI/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br><b>short title</b></a> | <a href="http://www.youtube.com/watch?feature=player_embedded&v=HgRdK_pVUTY" target="_blank"><img src="http://img.youtube.com/vi/HgRdK_pVUTY/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br><b>Natsuiro Matsuri – 500k Subs Celebration (FULLY TRANSLATED)</b></a> | <a href="http://www.youtube.com/watch?feature=player_embedded&v=H36RgkED4ow" target="_blank"><img src="http://img.youtube.com/vi/H36RgkED4ow/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br><b>Natsuiro Matsuri – Heart Attack Warning</b></a> | 
 > ---|---|---
@@ -64,7 +69,7 @@ See [Using regex to generate thumbnails](#using-regex-to-generate-thumbnails) fo
 </code></pre>
 </details>
 <details>
-<summary>This format is a compromise, but ugly and a hassle to adjust format. Also it's jank code, you'll just confuse the table part, let's not use this</summary>
+<summary>This format is a compromise, but the code is ugly and a hassle to adjust format. It's jank code, you'll just confuse the table part, let's not use this.</summary>
 
 > |||
 > |:---|:---
