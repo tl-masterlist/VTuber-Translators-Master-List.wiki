@@ -96,7 +96,7 @@ See [Using regex to generate thumbnails](#using-regex-to-generate-thumbnails) fo
 
 ## Using regex to generate thumbnails
 You can try to generate the plain format on this page: [https://regexr.com/5dge3](https://regexr.com/5dge3)  
-Just copy and paste the "Link to content examples" section.  
+Just copy and paste the "Link to content examples" section. If error occurs (250ms timeout) just refresh the page.
 
 **Lookup expression:**  
 ~~`\[(.*)\]\(.+\/(?:[\w\-]+\?v=|embed\/|v\/)?([\w\-]{11}).*\)`~~ (less accurate but faster)  
