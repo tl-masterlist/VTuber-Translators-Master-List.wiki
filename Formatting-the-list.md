@@ -94,8 +94,9 @@ You can try to generate the plain format on this page: [https://regexr.com/5dge3
 Just copy and paste the "Link to content examples" section.  
 
 **Lookup expression:**  
-`\[(.*)\]\(.+\/(?:[\w\-]+\?v=|embed\/|v\/)?([\w\-]{11}).*\)`  
-**List:**  
+~~`\[(.*)\]\(.+\/(?:[\w\-]+\?v=|embed\/|v\/)?([\w\-]{11}).*\)`~~ (less accurate but faster)  
+`\[(.+?)\]\((?:(?:https?:)?\/\/)?(?:(?:www|m)\.)?(?:youtube\.com|youtu.be)\/(?:[\w\-]+\?v=|embed\/|v\/)?([\w\-]{11})(?:\S+)?\)`  
+**Target:**  
 `<a href="http://www.youtube.com/watch?feature=player_embedded&v=$2" target="_blank"><img src="http://img.youtube.com/vi/$2/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br><b>$1</b></a>  \n\n`  
 
 `$1` refers to original URL text (video title). `$2` refers to YouTube video ID
