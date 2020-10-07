@@ -1,8 +1,8 @@
 # Markdown
-This is what we use. If you don't know how Markdown works, I suggest you learn it! [Here's a handy cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+This is what we use. If you don't know how Markdown works, I suggest you learn it! [Here's a handy cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
 
-## Items on list
+# Items on list
 <details>
   <summary>Spoiler styled</summary>
   So the list doesn't get too long
@@ -20,7 +20,7 @@ This is what we use. If you don't know how Markdown works, I suggest you learn i
 
 Make sure to add line breaks properly otherwise your code might bork.
 
-## Thumbnails
+# Thumbnails
 YouTube embed doesn't work on GitHub, so alternatively you can put an image of the video thumbnail and link the video.
 
 <details>
@@ -90,5 +90,5 @@ Just copy and paste the "Link to content examples" section
 &#x3C;a href=&#x22;http://www.youtube.com/watch?feature=player_embedded&#x26;v=H36RgkED4ow&#x22; target=&#x22;_blank&#x22;&#x3E;&#x3C;img src=&#x22;http://img.youtube.com/vi/H36RgkED4ow/0.jpg&#x22; alt=&#x22;Thumbnail&#x22; width=&#x22;240&#x22; height=&#x22;180&#x22; border=&#x22;10&#x22; /&#x3E;&#x3C;br&#x3E;&#x3C;b&#x3E;Natsuiro Matsuri &#x2013; Heart Attack Warning&#x3C;/b&#x3E;&#x3C;/a&#x3E; | </code></pre>
 </details>
 
-## Table of Contents
+# Table of Contents
 We don't really need to edit this, but just in case use [this generator here](https://ecotrust-canada.github.io/markdown-toc/). It converts headers into points on a TOC.
