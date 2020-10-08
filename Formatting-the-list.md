@@ -23,7 +23,7 @@ Example: Alice, <abbr title="Baba">ババ</abbr>, <abbr title="Coco">ココ</abb
 Make sure to add line breaks properly otherwise your text format might bork.
 
 # Thumbnails
-YouTube embed doesn't work on GitHub, so alternatively you can put an image of the video thumbnail and link the video.
+YouTube embed doesn't work on GitHub, so alternatively you can put an image of the video thumbnail and link the video. These are options to consider, once decided we will adhere to one of these formats.
 
 <details>
 <summary>This format is plain simple. It's what's already in use right now.</summary>
@@ -41,14 +41,26 @@ See [Using regex to generate thumbnails](#using-regex-to-generate-thumbnails) fo
 **The rest of these formats use [Tables](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables):**  
 
 <details>
-<summary>This format scales horizontally. It doesn't make the list long, but it doesn't look so good with more than 3 thumbnails. Also thumbnail gets squished if title is short.</summary>
+<summary>This format scales horizontally and uses pure markdown. It doesn't let us scale images manually so it defaults to auto size. Also not very user friendly as a small mistake would not render the table.</summary>
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=_L2DsyL06rI" target="_blank"><img src="http://img.youtube.com/vi/_L2DsyL06rI/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br><b>short title</b></a> | <a href="http://www.youtube.com/watch?feature=player_embedded&v=HgRdK_pVUTY" target="_blank"><img src="http://img.youtube.com/vi/HgRdK_pVUTY/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br><b>Natsuiro Matsuri – 500k Subs Celebration (FULLY TRANSLATED)</b></a> | <a href="http://www.youtube.com/watch?feature=player_embedded&v=H36RgkED4ow" target="_blank"><img src="http://img.youtube.com/vi/H36RgkED4ow/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br><b>Natsuiro Matsuri – Heart Attack Warning</b></a> | 
----|---|---
+ [![Thumbnail](http://img.youtube.com/vi/_L2DsyL06rI/0.jpg)  5 Minutes of Sleepy Matsuri](http://www.youtube.com/watch?feature=player_embedded&v=_L2DsyL06rI)  | [![Thumbnail](http://img.youtube.com/vi/HgRdK_pVUTY/0.jpg)  Natsuiro Matsuri – 500k Subs Celebration (FULLY TRANSLATED)](http://www.youtube.com/watch?feature=player_embedded&v=HgRdK_pVUTY)  | [![Thumbnail](http://img.youtube.com/vi/H36RgkED4ow/0.jpg)  Natsuiro Matsuri – Heart Attack Warning](http://www.youtube.com/watch?feature=player_embedded&v=H36RgkED4ow)  |
+|---|---|---
 
 **Code:**
-<pre><code> &#x3C;a href=&#x22;http://www.youtube.com/watch?feature=player_embedded&#x26;v=_L2DsyL06rI&#x22; target=&#x22;_blank&#x22;&#x3E;&#x3C;img src=&#x22;http://img.youtube.com/vi/_L2DsyL06rI/0.jpg&#x22; alt=&#x22;Thumbnail&#x22; width=&#x22;240&#x22; height=&#x22;180&#x22; border=&#x22;10&#x22; /&#x3E;&#x3C;br&#x3E;&#x3C;b&#x3E;short title&#x3C;/b&#x3E;&#x3C;/a&#x3E; | &#x3C;a href=&#x22;http://www.youtube.com/watch?feature=player_embedded&#x26;v=HgRdK_pVUTY&#x22; target=&#x22;_blank&#x22;&#x3E;&#x3C;img src=&#x22;http://img.youtube.com/vi/HgRdK_pVUTY/0.jpg&#x22; alt=&#x22;Thumbnail&#x22; width=&#x22;240&#x22; height=&#x22;180&#x22; border=&#x22;10&#x22; /&#x3E;&#x3C;br&#x3E;&#x3C;b&#x3E;Natsuiro Matsuri &#x2013; 500k Subs Celebration (FULLY TRANSLATED)&#x3C;/b&#x3E;&#x3C;/a&#x3E; | &#x3C;a href=&#x22;http://www.youtube.com/watch?feature=player_embedded&#x26;v=H36RgkED4ow&#x22; target=&#x22;_blank&#x22;&#x3E;&#x3C;img src=&#x22;http://img.youtube.com/vi/H36RgkED4ow/0.jpg&#x22; alt=&#x22;Thumbnail&#x22; width=&#x22;240&#x22; height=&#x22;180&#x22; border=&#x22;10&#x22; /&#x3E;&#x3C;br&#x3E;&#x3C;b&#x3E;Natsuiro Matsuri &#x2013; Heart Attack Warning&#x3C;/b&#x3E;&#x3C;/a&#x3E; | 
+<pre><code> [![Thumbnail](http://img.youtube.com/vi/_L2DsyL06rI/0.jpg)  5 Minutes of Sleepy Matsuri](http://www.youtube.com/watch?feature=player_embedded&v=_L2DsyL06rI)  | [![Thumbnail](http://img.youtube.com/vi/HgRdK_pVUTY/0.jpg)  Natsuiro Matsuri – 500k Subs Celebration (FULLY TRANSLATED)](http://www.youtube.com/watch?feature=player_embedded&v=HgRdK_pVUTY)  | [![Thumbnail](http://img.youtube.com/vi/H36RgkED4ow/0.jpg)  Natsuiro Matsuri – Heart Attack Warning](http://www.youtube.com/watch?feature=player_embedded&v=H36RgkED4ow)  |
  ---|---|---</code></pre>
+
+</details>
+
+<details>
+<summary>This format scales horizontally. It doesn't make the list long, but it doesn't look so good with more than 3 thumbnails. Also thumbnail gets squished if title is short.</summary>
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=_L2DsyL06rI" target="_blank"><img src="http://img.youtube.com/vi/_L2DsyL06rI/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br /><b>short title</b></a> | <a href="http://www.youtube.com/watch?feature=player_embedded&v=HgRdK_pVUTY" target="_blank"><img src="http://img.youtube.com/vi/HgRdK_pVUTY/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br /><b>Natsuiro Matsuri – 500k Subs Celebration (FULLY TRANSLATED)</b></a> | <a href="http://www.youtube.com/watch?feature=player_embedded&v=H36RgkED4ow" target="_blank"><img src="http://img.youtube.com/vi/H36RgkED4ow/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br /><b>Natsuiro Matsuri – Heart Attack Warning</b></a> | <a href="http://www.youtube.com/watch?feature=player_embedded&v=_L2DsyL06rI" target="_blank"><img src="http://img.youtube.com/vi/_L2DsyL06rI/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br /><b>a very very very long title that stretches longer than the image</b></a> |
+---|---|---|---
+
+**Code:**
+<pre><code> &#x3C;a href=&#x22;http://www.youtube.com/watch?feature=player_embedded&#x26;v=_L2DsyL06rI&#x22; target=&#x22;_blank&#x22;&#x3E;&#x3C;img src=&#x22;http://img.youtube.com/vi/_L2DsyL06rI/0.jpg&#x22; alt=&#x22;Thumbnail&#x22; width=&#x22;240&#x22; height=&#x22;180&#x22; border=&#x22;10&#x22; /&#x3E;&#x3C;br&#x3E;&#x3C;b&#x3E;short title&#x3C;/b&#x3E;&#x3C;/a&#x3E; | &#x3C;a href=&#x22;http://www.youtube.com/watch?feature=player_embedded&#x26;v=HgRdK_pVUTY&#x22; target=&#x22;_blank&#x22;&#x3E;&#x3C;img src=&#x22;http://img.youtube.com/vi/HgRdK_pVUTY/0.jpg&#x22; alt=&#x22;Thumbnail&#x22; width=&#x22;240&#x22; height=&#x22;180&#x22; border=&#x22;10&#x22; /&#x3E;&#x3C;br&#x3E;&#x3C;b&#x3E;Natsuiro Matsuri &#x2013; 500k Subs Celebration (FULLY TRANSLATED)&#x3C;/b&#x3E;&#x3C;/a&#x3E; | &#x3C;a href=&#x22;http://www.youtube.com/watch?feature=player_embedded&#x26;v=H36RgkED4ow&#x22; target=&#x22;_blank&#x22;&#x3E;&#x3C;img src=&#x22;http://img.youtube.com/vi/H36RgkED4ow/0.jpg&#x22; alt=&#x22;Thumbnail&#x22; width=&#x22;240&#x22; height=&#x22;180&#x22; border=&#x22;10&#x22; /&#x3E;&#x3C;br&#x3E;&#x3C;b&#x3E;Natsuiro Matsuri &#x2013; Heart Attack Warning&#x3C;/b&#x3E;&#x3C;/a&#x3E; |  &#x3C;a href=&#x22;http://www.youtube.com/watch?feature=player_embedded&#x26;v=_L2DsyL06rI&#x22; target=&#x22;_blank&#x22;&#x3E;&#x3C;img src=&#x22;http://img.youtube.com/vi/_L2DsyL06rI/0.jpg&#x22; alt=&#x22;Thumbnail&#x22; width=&#x22;240&#x22; height=&#x22;180&#x22; border=&#x22;10&#x22; /&#x3E;&#x3C;br&#x3E;&#x3C;b&#x3E;short title&#x3C;/b&#x3E;&#x3C;/a&#x3E; |
+ ---|---|---|---</code></pre>
 
 </details>
 <details>
@@ -98,9 +110,9 @@ See [Using regex to generate thumbnails](#using-regex-to-generate-thumbnails) fo
   <summary>This format uses HTML &#x3C;table&#x3E tag. It is also easily generated/scalable but it's not markdown. GitHub doesn't allow defining styles but the code does look much cleaner.</summary>
 <table>
   <tr>
-    <td><a href="http://www.youtube.com/watch?feature=player_embedded&v=_L2DsyL06rI" target="_blank"><img src="http://img.youtube.com/vi/_L2DsyL06rI/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br><b>5 Minutes of Sleepy Matsuri</b></a></td>  
-    <td><a href="http://www.youtube.com/watch?feature=player_embedded&v=HgRdK_pVUTY" target="_blank"><img src="http://img.youtube.com/vi/HgRdK_pVUTY/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br><b>Natsuiro Matsuri – 500k Subs Celebration (FULLY TRANSLATED)</b></a></td>  
-    <td><a href="http://www.youtube.com/watch?feature=player_embedded&v=H36RgkED4ow" target="_blank"><img src="http://img.youtube.com/vi/H36RgkED4ow/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br><b>Natsuiro Matsuri – Heart Attack Warning</b></a></td> 
+    <td><a href="http://www.youtube.com/watch?feature=player_embedded&v=_L2DsyL06rI" target="_blank"><img src="http://img.youtube.com/vi/_L2DsyL06rI/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br /><b>5 Minutes of Sleepy Matsuri</b></a></td>  
+    <td><a href="http://www.youtube.com/watch?feature=player_embedded&v=HgRdK_pVUTY" target="_blank"><img src="http://img.youtube.com/vi/HgRdK_pVUTY/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br /><b>Natsuiro Matsuri – 500k Subs Celebration (FULLY TRANSLATED)</b></a></td>  
+    <td><a href="http://www.youtube.com/watch?feature=player_embedded&v=H36RgkED4ow" target="_blank"><img src="http://img.youtube.com/vi/H36RgkED4ow/0.jpg" alt="Thumbnail" width="240" height="180" border="10" /><br /><b>Natsuiro Matsuri – Heart Attack Warning</b></a></td> 
   </tr>
 </table>
 
