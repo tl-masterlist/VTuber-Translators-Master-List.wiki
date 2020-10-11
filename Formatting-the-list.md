@@ -20,6 +20,7 @@ This is the template, let's stick to it.
 
 </details>
 ```
+Last but not least, delete commented sections.
 
 # List order
 **The order of the list does not represent any ranking whatsoever.**
