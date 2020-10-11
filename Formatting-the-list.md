@@ -5,13 +5,14 @@ This is what we use. If you don't know how Markdown works, I suggest you learn i
 This is the template, let's stick to it.
 ```markdown
 <details>
- <summary>ISSUE NAME HERE</summary>  // e.g. [JP-EN]Default TL Group
+ <summary>ISSUE NAME HERE</summary>  // e.g. [JP-EN]Default TL Channel
  
  ![Channel picture](link-to-channel-picture) // use copy image address
  
 // paste issue content here
 // Tip: you can "quote reply" an issue then remove the blockquote 
 // (select the quoted part and click on "Insert a quote". It will remove the blockquote)
+// Remove "thumbs up/down to vote" section
 // Then add thumbnails generated from regex (see below)
 
 * **[Link to discussion](PASTE-ISSUE-LINK-HERE)** 
