@@ -21,7 +21,17 @@ This is the template, let's stick to it.
 ```
 
 # List order
-Latin alphabetical (ignoring diacritics) in ascending order is preferred (A-Z). Due to the audience of this list, we opt to romanize kana before sorting if no English translation is available but retain channel names as is.  
+**The order of the list does not represent any ranking whatsoever.**
+
+Categorized by languages supported, the order is based on number of VTubers speaking mentioned language based on number of pages in [Virtual YouTuber Wiki categories](https://virtualyoutuber.fandom.com/wiki/Special:Categories). Hopefully it would also represent the distribution of languages supported by translators better. (Feedbacks are also appreciated!)  
+1. Multilingual
+2. JP-EN
+3. ID-EN
+4. CN-EN
+5. KR-EN
+6. Others
+
+Each category is sorted by **latin alphabetical (ignoring diacritics) in ascending order (A-Z) of translator/channel names**. Due to the audience of this list, we opt to romanize <abbr title="Japanese letters">kana</abbr> before sorting if no English translation is available but retain channel names as is.  
 Example: Alice, <abbr title="Baba">ババ</abbr>, <abbr title="Coco">ココ</abbr>, <abbr title="Dmitry">Дми́трий</abbr>, Ëve, Frank, Gomenasorry Subs, <abbr title="Haachama">はあちゃま</abbr> Simp, Ivan, Judy, <abbr title="Kusa Subs">草 Subs</abbr>,  and so on.
 
 # Collapsible items
