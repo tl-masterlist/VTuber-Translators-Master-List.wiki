@@ -20,7 +20,7 @@ This is the template, let's stick to it.
 
 </details>
 ```
-Last but not least, delete commented sections.
+Last but not least, delete commented sections and most importantly **preview your changes!** Avoid unnecessary commits for typos and misformatted entries.
 
 # List order
 **The order of the list does not represent any ranking whatsoever.**
