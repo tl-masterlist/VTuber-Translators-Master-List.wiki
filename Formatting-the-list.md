@@ -1,20 +1,39 @@
 # Markdown
 This is what we use. If you don't know how Markdown works, I suggest you learn it! [Here's a handy cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
+# Template
+This is the template, let's stick to it.
+```markdown
+<details>
+ <summary>ISSUE NAME HERE</summary>  // e.g. [JP-EN]Default TL Group
+ 
+ ![Channel picture](link-to-channel-picture) // use copy image address
+ 
+// paste issue content here
+// Tip: you can "quote reply" an issue then remove the blockquote 
+// (select the quoted part and click on "Insert a quote". It will remove the blockquote)
+// Then add thumbnails generated from regex (see below)
+
+* **[Link to discussion](PASTE-ISSUE-LINK-HERE)** 
+// e.g. https://github.com/tl-masterlist/VTuber-Translators-Master-List/issues/0
+
+</details>
+```
+
 # List order
 Latin alphabetical (ignoring diacritics) in ascending order is preferred (A-Z). Due to the audience of this list, we opt to romanize kana before sorting if no English translation is available but retain channel names as is.  
 Example: Alice, <abbr title="Baba">ババ</abbr>, <abbr title="Coco">ココ</abbr>, <abbr title="Dmitry">Дми́трий</abbr>, Ëve, Frank, Gomenasorry Subs, <abbr title="Haachama">はあちゃま</abbr> Simp, Ivan, Judy, <abbr title="Kusa Subs">草 Subs</abbr>,  and so on.
 
-# Items on list
+# Collapsible items
 <details>
-  <summary>Spoiler styled</summary>
+  <summary>Collapsible</summary>
   So the list doesn't get too long
 </details>
 
 **Code:**  
 ```markdown
 <details>
-  <summary>Spoiler styled</summary>
+  <summary>Collapsible</summary>
   So the list doesn't get too long
 </details>
 ```
