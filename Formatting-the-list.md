@@ -212,3 +212,6 @@ Alternative:
 
 # Table of Contents
 We don't really need to edit this, but just in case use [this generator here](https://ecotrust-canada.github.io/markdown-toc/). It converts headers into points on a TOC.
+
+# Committing changes
+Please reference the issue of the item you added (write an issue reference like this "[#5](https://github.com/tl-masterlist/VTuber-Translators-Master-List/issues/5)" in commit message). Only add one item for each commit/pull request.
